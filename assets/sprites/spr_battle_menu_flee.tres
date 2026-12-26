@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://fkpmpodopcee"]
+
+[ext_resource type="Texture2D" uid="uid://cymg61667k23w" path="res://assets/sprites/spr_battle_menu_flee/f0.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cd7kqguggssis" path="res://assets/sprites/spr_battle_menu_flee/f1.png" id="2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

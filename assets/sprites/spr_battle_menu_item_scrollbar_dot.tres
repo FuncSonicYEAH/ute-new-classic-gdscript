@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dhir2vgolmn44"]
+
+[ext_resource type="Texture2D" uid="uid://bg38etyhotsx8" path="res://assets/sprites/spr_battle_menu_item_scrollbar_dot/f0.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bnktygc675kt5" path="res://assets/sprites/spr_battle_menu_item_scrollbar_dot/f1.png" id="2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

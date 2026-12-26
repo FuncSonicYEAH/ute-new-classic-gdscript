@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/engine/overworld/trigger_warp.gd" id="1_maphb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iqsw1"]
+
+[node name="TriggerWarp" type="Area2D" unique_id=1612911498]
+monitoring = false
+monitorable = false
+script = ExtResource("1_maphb")
+
+[node name="Mask" type="CollisionShape2D" parent="." unique_id=546111912]
+position = Vector2(10, 10)
+shape = SubResource("RectangleShape2D_iqsw1")

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/engine/overworld/hint_border.gd" id="1_424vy"]
+
+[node name="HintBorder" type="Node2D" unique_id=1878710260]
+script = ExtResource("1_424vy")

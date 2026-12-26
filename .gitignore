@@ -1,0 +1,9 @@
+# Godot 4+
+.godot/
+/android/
+*.translation
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

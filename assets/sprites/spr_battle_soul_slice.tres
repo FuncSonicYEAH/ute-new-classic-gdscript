@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d1lukmn2mw14w"]
+
+[ext_resource type="Texture2D" uid="uid://ddqw2ugk5d2op" path="res://assets/sprites/spr_battle_soul_slice/f0.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c5s1cf0f1vq7" path="res://assets/sprites/spr_battle_soul_slice/f1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bsfp551vdbx45" path="res://assets/sprites/spr_battle_soul_slice/f2.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b60nj7ivllxfa" path="res://assets/sprites/spr_battle_soul_slice/f3.png" id="4"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

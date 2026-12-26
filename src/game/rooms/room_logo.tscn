@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d38mmsdsnlwlt"]
+
+[ext_resource type="Script" path="res://src/engine/rooms/room_host.gd" id="1_wxhel"]
+
+[node name="RoomLogo" type="Node2D" unique_id=399705463]
+script = ExtResource("1_wxhel")

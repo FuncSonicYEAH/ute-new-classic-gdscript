@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://tc7byk2r4a51"]
+
+[ext_resource type="Texture2D" uid="uid://b81w2nipdrpjq" path="res://assets/sprites/spr_battle_ui_hp/f0.png" id="1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

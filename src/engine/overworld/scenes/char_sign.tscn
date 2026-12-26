@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/engine/overworld/char_sign.gd" id="1_mfh8s"]
+[ext_resource type="SpriteFrames" path="res://assets/sprites/spr_char_sign.tres" id="2_vk450"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7hfq"]
+size = Vector2(20, 15)
+
+[node name="CharSign" type="CharacterBody2D" unique_id=977328639]
+script = ExtResource("1_mfh8s")
+sprite_name = "spr_char_sign"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=2082743847]
+sprite_frames = ExtResource("2_vk450")
+centered = false
+offset = Vector2(-10, -20)
+
+[node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1013310765]
+position = Vector2(0, -7.5)
+shape = SubResource("RectangleShape2D_i7hfq")

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/engine/overworld/hint_landmark.gd" id="1_m8k3e"]
+
+[node name="HintLandmark" type="Node2D" unique_id=657680972]
+script = ExtResource("1_m8k3e")
+
+[node name="Marker" type="Marker2D" parent="." unique_id=755020605]

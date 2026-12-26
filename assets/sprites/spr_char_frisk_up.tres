@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b1s3pbcet4sbq"]
+
+[ext_resource type="Texture2D" uid="uid://b6b155vs3fh27" path="res://assets/sprites/spr_char_frisk_up/f0.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dur0j1g8mpskv" path="res://assets/sprites/spr_char_frisk_up/f1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://8oysseiucypv" path="res://assets/sprites/spr_char_frisk_up/f2.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://d3l6e13xhup6d" path="res://assets/sprites/spr_char_frisk_up/f3.png" id="4"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dxue5skuknenu"]
+
+[ext_resource type="Script" path="res://src/engine/rooms/room_host.gd" id="1_0jmkh"]
+
+[node name="RoomBattle" type="Node2D" unique_id=517949965]
+script = ExtResource("1_0jmkh")
+room_name = "room_battle"

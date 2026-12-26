@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://f11a234kgu67"]
+
+[ext_resource type="Texture2D" uid="uid://nj13h56v2wsk" path="res://assets/sprites/spr_gamepad_ps4_large_triangle/f0.png" id="1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

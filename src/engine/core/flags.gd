@@ -1,0 +1,43 @@
+class_name Flags
+extends RefCounted
+## Save flag keys (reference FLAG_* macros).
+
+const StaticName : String = "name"
+const StaticLv : String = "lv"
+const StaticHpMax : String = "hp_max"
+const StaticHp : String = "hp"
+const StaticAtk : String = "atk"
+const StaticAtkItem : String = "atk_item"
+const StaticDef : String = "def"
+const StaticDefItem : String = "def_item"
+const StaticSpd : String = "spd"
+const StaticSpdItem : String = "spd_item"
+const StaticInv : String = "inv"
+const StaticInvItem : String = "inv_item"
+const StaticExp : String = "exp"
+const StaticGold : String = "gold"
+const StaticItemWeapon : String = "item_weapon"
+const StaticItemArmor : String = "item_armor"
+const StaticBattleMenuFightObj : String = "battle_menu_fight_obj"
+const StaticPlot : String = "plot"
+const StaticKills : String = "kills"
+const StaticRoom : String = "room"
+const StaticTime : String = "time"
+const StaticFun : String = "fun"
+
+const InfoName : String = "name"
+const InfoLv : String = "lv"
+const InfoTime : String = "time"
+const InfoRoom : String = "room"
+
+const TempEncounter : String = "encounter_id"
+const TempBattleRoomReturn : String = "battle_room_return"
+## Port-only companion of TempBattleRoomReturn: where the player stood when the encounter began (room_persistent restores the room instance in the reference).
+const TempBattlePlayerX : String = "battle_player_x"
+const TempBattlePlayerY : String = "battle_player_y"
+const TempBattlePlayerDir : String = "battle_player_dir"
+const TempGameoverSoulX : String = "gameover_soul_x"
+const TempGameoverSoulY : String = "gameover_soul_y"
+const TempTriggerWarpLandmark : String = "trigger_warp_landmark"
+const TempTriggerWarpDir : String = "trigger_warp_dir"
+const TempTextTyperChoice : String = "text_typer_choice"

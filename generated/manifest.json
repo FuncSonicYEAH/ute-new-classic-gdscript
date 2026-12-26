@@ -1,0 +1,2823 @@
+{
+  "Sprites": [
+    {
+      "Name": "spr_battle_damage_miss",
+      "Width": 118,
+      "Height": 30,
+      "OriginX": 59,
+      "OriginY": 15,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 117,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_damage_miss.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_damage_miss/f0.png",
+          "Width": 118,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_damage",
+      "Width": 30,
+      "Height": 30,
+      "OriginX": 15,
+      "OriginY": 15,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 29,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_damage.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f0.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f1.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f2.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f3.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f4.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f5.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f6.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f7.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f8.png",
+          "Width": 30,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_damage/f9.png",
+          "Width": 30,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_dialog_enemy_corner",
+      "Width": 11,
+      "Height": 11,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 10,
+      "BBoxBottom": 10,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_dialog_enemy_corner.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_dialog_enemy_corner/f0.png",
+          "Width": 11,
+          "Height": 11
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_dialog_enemy_spike_wide",
+      "Width": 27,
+      "Height": 19,
+      "OriginX": 27,
+      "OriginY": 19,
+      "OriginEnum": 9,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 26,
+      "BBoxBottom": 18,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_dialog_enemy_spike_wide.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_dialog_enemy_spike_wide/f0.png",
+          "Width": 27,
+          "Height": 19
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_dialog_enemy_spike",
+      "Width": 13,
+      "Height": 13,
+      "OriginX": 13,
+      "OriginY": 13,
+      "OriginEnum": 9,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 12,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_dialog_enemy_spike.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_dialog_enemy_spike/f0.png",
+          "Width": 13,
+          "Height": 13
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_fight_aim",
+      "Width": 14,
+      "Height": 128,
+      "OriginX": 7,
+      "OriginY": 64,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 13,
+      "BBoxBottom": 127,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_fight_aim.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_aim/f0.png",
+          "Width": 14,
+          "Height": 128
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_aim/f1.png",
+          "Width": 14,
+          "Height": 128
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_fight_anim_knife",
+      "Width": 26,
+      "Height": 110,
+      "OriginX": 13,
+      "OriginY": 55,
+      "OriginEnum": 4,
+      "Speed": 10,
+      "SpeedIsFps": true,
+      "BBoxLeft": 7,
+      "BBoxTop": 5,
+      "BBoxRight": 24,
+      "BBoxBottom": 100,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_fight_anim_knife.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f0.png",
+          "Width": 26,
+          "Height": 110
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f1.png",
+          "Width": 26,
+          "Height": 110
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f2.png",
+          "Width": 26,
+          "Height": 110
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f3.png",
+          "Width": 26,
+          "Height": 110
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f4.png",
+          "Width": 26,
+          "Height": 110
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_anim_knife/f5.png",
+          "Width": 26,
+          "Height": 110
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_fight_bg",
+      "Width": 546,
+      "Height": 115,
+      "OriginX": 273,
+      "OriginY": 57,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 545,
+      "BBoxBottom": 114,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_fight_bg.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_fight_bg/f0.png",
+          "Width": 546,
+          "Height": 115
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_flee",
+      "Width": 16,
+      "Height": 24,
+      "OriginX": 16,
+      "OriginY": 24,
+      "OriginEnum": 9,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 15,
+      "BBoxBottom": 23,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_flee.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_flee/f0.png",
+          "Width": 16,
+          "Height": 24
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_flee/f1.png",
+          "Width": 16,
+          "Height": 24
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_item_scrollbar_arrow",
+      "Width": 14,
+      "Height": 8,
+      "OriginX": 7,
+      "OriginY": 4,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 13,
+      "BBoxBottom": 7,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_item_scrollbar_arrow.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_item_scrollbar_arrow/f0.png",
+          "Width": 14,
+          "Height": 8
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_menu_item_scrollbar_dot",
+      "Width": 10,
+      "Height": 10,
+      "OriginX": 5,
+      "OriginY": 5,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 9,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_menu_item_scrollbar_dot.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_menu_item_scrollbar_dot/f0.png",
+          "Width": 10,
+          "Height": 10
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_menu_item_scrollbar_dot/f1.png",
+          "Width": 10,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_soul_break",
+      "Width": 20,
+      "Height": 16,
+      "OriginX": 10,
+      "OriginY": 8,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 15,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_soul_break.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_soul_break/f0.png",
+          "Width": 20,
+          "Height": 16
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_soul_red",
+      "Width": 16,
+      "Height": 16,
+      "OriginX": 8,
+      "OriginY": 8,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 15,
+      "BBoxBottom": 15,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_soul_red.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_soul_red/f0.png",
+          "Width": 16,
+          "Height": 16
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_soul_red/f1.png",
+          "Width": 16,
+          "Height": 16
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_soul_slice",
+      "Width": 8,
+      "Height": 8,
+      "OriginX": 4,
+      "OriginY": 4,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 7,
+      "BBoxBottom": 7,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_soul_slice.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_soul_slice/f0.png",
+          "Width": 8,
+          "Height": 8
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_soul_slice/f1.png",
+          "Width": 8,
+          "Height": 8
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_soul_slice/f2.png",
+          "Width": 8,
+          "Height": 8
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_soul_slice/f3.png",
+          "Width": 8,
+          "Height": 8
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_soul",
+      "Width": 16,
+      "Height": 16,
+      "OriginX": 8,
+      "OriginY": 8,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 15,
+      "BBoxBottom": 15,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_soul.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_soul/f0.png",
+          "Width": 16,
+          "Height": 16
+        },
+        {
+          "File": "res://assets/sprites/spr_battle_soul/f1.png",
+          "Width": 16,
+          "Height": 16
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_ui_hp",
+      "Width": 23,
+      "Height": 10,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 22,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_ui_hp.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_ui_hp/f0.png",
+          "Width": 23,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_battle_ui_kr",
+      "Width": 23,
+      "Height": 10,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 22,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_battle_ui_kr.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_battle_ui_kr/f0.png",
+          "Width": 23,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_bg_area_1",
+      "Width": 319,
+      "Height": 339,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 81,
+      "BBoxTop": 86,
+      "BBoxRight": 238,
+      "BBoxBottom": 338,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_bg_area_1.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_bg_area_1/f0.png",
+          "Width": 319,
+          "Height": 339
+        }
+      ]
+    },
+    {
+      "Name": "spr_block_corner",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 18,
+      "BBoxBottom": 18,
+      "BBoxMode": 0,
+      "CollisionKind": 0,
+      "SpriteFramesRes": "res://assets/sprites/spr_block_corner.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_block_corner/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_block",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_block.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_block/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_border_simple",
+      "Width": 960,
+      "Height": 540,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 959,
+      "BBoxBottom": 539,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_border_simple.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_border_simple/f0.png",
+          "Width": 960,
+          "Height": 540
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_box",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 10,
+      "OriginY": 20,
+      "OriginEnum": 7,
+      "Speed": 30,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 10,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 2,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_box.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_box/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_frisk_down",
+      "Width": 20,
+      "Height": 30,
+      "OriginX": 10,
+      "OriginY": 30,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_frisk_down.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_frisk_down/f0.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_down/f1.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_down/f2.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_down/f3.png",
+          "Width": 20,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_frisk_mask",
+      "Width": 20,
+      "Height": 30,
+      "OriginX": 10,
+      "OriginY": 30,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 20,
+      "BBoxRight": 19,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_frisk_mask.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_frisk_mask/f0.png",
+          "Width": 20,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_frisk_right",
+      "Width": 20,
+      "Height": 30,
+      "OriginX": 10,
+      "OriginY": 30,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 2,
+      "BBoxTop": 1,
+      "BBoxRight": 18,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_frisk_right.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_frisk_right/f0.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_right/f1.png",
+          "Width": 20,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_frisk_up",
+      "Width": 20,
+      "Height": 30,
+      "OriginX": 10,
+      "OriginY": 30,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 29,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_frisk_up.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_frisk_up/f0.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_up/f1.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_up/f2.png",
+          "Width": 20,
+          "Height": 30
+        },
+        {
+          "File": "res://assets/sprites/spr_char_frisk_up/f3.png",
+          "Width": 20,
+          "Height": 30
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_save",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 10,
+      "OriginY": 20,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 1,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_save.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_save/f0.png",
+          "Width": 20,
+          "Height": 20
+        },
+        {
+          "File": "res://assets/sprites/spr_char_save/f1.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_char_sign",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 10,
+      "OriginY": 20,
+      "OriginEnum": 7,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 5,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 2,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_char_sign.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_char_sign/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_closed_captions_corner",
+      "Width": 10,
+      "Height": 10,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 9,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_closed_captions_corner.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_closed_captions_corner/f0.png",
+          "Width": 10,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_default",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_default.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_default/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_demo_playing",
+      "Width": 62,
+      "Height": 15,
+      "OriginX": 31,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 61,
+      "BBoxBottom": 14,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_demo_playing.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_demo_playing/f0.png",
+          "Width": 62,
+          "Height": 15
+        }
+      ]
+    },
+    {
+      "Name": "spr_demo_recording",
+      "Width": 51,
+      "Height": 15,
+      "OriginX": 25,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 50,
+      "BBoxBottom": 14,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_demo_recording.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_demo_recording/f0.png",
+          "Width": 51,
+          "Height": 15
+        }
+      ]
+    },
+    {
+      "Name": "spr_exclamation",
+      "Width": 10,
+      "Height": 12,
+      "OriginX": 10,
+      "OriginY": 12,
+      "OriginEnum": 9,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 9,
+      "BBoxBottom": 11,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_exclamation.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_exclamation/f0.png",
+          "Width": 10,
+          "Height": 12
+        },
+        {
+          "File": "res://assets/sprites/spr_exclamation/f1.png",
+          "Width": 10,
+          "Height": 12
+        },
+        {
+          "File": "res://assets/sprites/spr_exclamation/f2.png",
+          "Width": 10,
+          "Height": 12
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_circle",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_circle.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_circle/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_cross",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_cross.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_cross/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_l1",
+      "Width": 16,
+      "Height": 10,
+      "OriginX": 8,
+      "OriginY": 5,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_l1.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_l1/f0.png",
+          "Width": 16,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_l2",
+      "Width": 16,
+      "Height": 12,
+      "OriginX": 8,
+      "OriginY": 6,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 11,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_l2.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_l2/f0.png",
+          "Width": 16,
+          "Height": 12
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_l3",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_l3.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_l3/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_options",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 15,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_options.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_options/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_r1",
+      "Width": 16,
+      "Height": 10,
+      "OriginX": 8,
+      "OriginY": 5,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 9,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_r1.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_r1/f0.png",
+          "Width": 16,
+          "Height": 10
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_r2",
+      "Width": 16,
+      "Height": 12,
+      "OriginX": 8,
+      "OriginY": 6,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 11,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_r2.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_r2/f0.png",
+          "Width": 16,
+          "Height": 12
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_r3",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_r3.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_r3/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_square",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_square.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_square/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_touchpad",
+      "Width": 16,
+      "Height": 9,
+      "OriginX": 8,
+      "OriginY": 4,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 8,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_touchpad.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_touchpad/f0.png",
+          "Width": 16,
+          "Height": 9
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_large_triangle",
+      "Width": 16,
+      "Height": 14,
+      "OriginX": 8,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 1,
+      "BBoxTop": 0,
+      "BBoxRight": 14,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_large_triangle.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_large_triangle/f0.png",
+          "Width": 16,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_circle",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_circle.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_circle/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_cross",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_cross.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_cross/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_dpad_left",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 4,
+      "BBoxRight": 11,
+      "BBoxBottom": 10,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_dpad_left.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_dpad_left/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_dpad_right",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 4,
+      "BBoxRight": 11,
+      "BBoxBottom": 10,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_dpad_right.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_dpad_right/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_l1",
+      "Width": 13,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 3,
+      "BBoxRight": 12,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_l1.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_l1/f0.png",
+          "Width": 13,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_l2",
+      "Width": 13,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 12,
+      "BBoxBottom": 11,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_l2.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_l2/f0.png",
+          "Width": 13,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_l3",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_l3.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_l3/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_options",
+      "Width": 18,
+      "Height": 14,
+      "OriginX": 9,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 17,
+      "BBoxBottom": 13,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_options.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_options/f0.png",
+          "Width": 18,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_r1",
+      "Width": 13,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 3,
+      "BBoxRight": 12,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_r1.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_r1/f0.png",
+          "Width": 13,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_r2",
+      "Width": 13,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 12,
+      "BBoxBottom": 11,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_r2.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_r2/f0.png",
+          "Width": 13,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_r3",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_r3.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_r3/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_square",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_square.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_square/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_touchpad",
+      "Width": 13,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 3,
+      "BBoxRight": 12,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_touchpad.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_touchpad/f0.png",
+          "Width": 13,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_gamepad_ps4_small_triangle",
+      "Width": 12,
+      "Height": 14,
+      "OriginX": 6,
+      "OriginY": 7,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 1,
+      "BBoxRight": 11,
+      "BBoxBottom": 12,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_gamepad_ps4_small_triangle.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_gamepad_ps4_small_triangle/f0.png",
+          "Width": 12,
+          "Height": 14
+        }
+      ]
+    },
+    {
+      "Name": "spr_hint_bgm",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_hint_bgm.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_hint_bgm/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_hint_border",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_hint_border.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_hint_border/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_hint_half_size",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_hint_half_size.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_hint_half_size/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_hint_landmark",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 20,
+      "OriginY": 20,
+      "OriginEnum": 9,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_hint_landmark.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_hint_landmark/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    },
+    {
+      "Name": "spr_logo",
+      "Width": 267,
+      "Height": 57,
+      "OriginX": 133,
+      "OriginY": 28,
+      "OriginEnum": 4,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 266,
+      "BBoxBottom": 56,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_logo.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_logo/f0.png",
+          "Width": 267,
+          "Height": 57
+        }
+      ]
+    },
+    {
+      "Name": "spr_pixel",
+      "Width": 1,
+      "Height": 1,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 0,
+      "BBoxBottom": 0,
+      "BBoxMode": 0,
+      "CollisionKind": 5,
+      "SpriteFramesRes": "res://assets/sprites/spr_pixel.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_pixel/f0.png",
+          "Width": 1,
+          "Height": 1
+        }
+      ]
+    },
+    {
+      "Name": "spr_trigger",
+      "Width": 20,
+      "Height": 20,
+      "OriginX": 0,
+      "OriginY": 0,
+      "OriginEnum": 0,
+      "Speed": 15,
+      "SpeedIsFps": true,
+      "BBoxLeft": 0,
+      "BBoxTop": 0,
+      "BBoxRight": 19,
+      "BBoxBottom": 19,
+      "BBoxMode": 0,
+      "CollisionKind": 1,
+      "SpriteFramesRes": "res://assets/sprites/spr_trigger.tres",
+      "Frames": [
+        {
+          "File": "res://assets/sprites/spr_trigger/f0.png",
+          "Width": 20,
+          "Height": 20
+        }
+      ]
+    }
+  ],
+  "Sounds": [
+    {
+      "Name": "snd_break_0",
+      "File": "res://assets/audio/snd_break_0.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_break_1",
+      "File": "res://assets/audio/snd_break_1.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_damage",
+      "File": "res://assets/audio/snd_damage.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_encounter_soul_move",
+      "File": "res://assets/audio/snd_encounter_soul_move.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_exclamation",
+      "File": "res://assets/audio/snd_exclamation.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_flee",
+      "File": "res://assets/audio/snd_flee.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_hurt",
+      "File": "res://assets/audio/snd_hurt.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_item_equip",
+      "File": "res://assets/audio/snd_item_equip.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_item_heal",
+      "File": "res://assets/audio/snd_item_heal.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_item_swallow",
+      "File": "res://assets/audio/snd_item_swallow.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_level_up",
+      "File": "res://assets/audio/snd_level_up.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_logo",
+      "File": "res://assets/audio/snd_logo.ogg",
+      "Format": "ogg",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_menu_cancel",
+      "File": "res://assets/audio/snd_menu_cancel.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_menu_confirm",
+      "File": "res://assets/audio/snd_menu_confirm.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_menu_switch",
+      "File": "res://assets/audio/snd_menu_switch.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_noise",
+      "File": "res://assets/audio/snd_noise.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_phone_box",
+      "File": "res://assets/audio/snd_phone_box.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_phone_call",
+      "File": "res://assets/audio/snd_phone_call.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_phone_status",
+      "File": "res://assets/audio/snd_phone_status.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_save",
+      "File": "res://assets/audio/snd_save.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_slice",
+      "File": "res://assets/audio/snd_slice.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_spike_disable",
+      "File": "res://assets/audio/snd_spike_disable.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_text_voice_default",
+      "File": "res://assets/audio/snd_text_voice_default.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_text_voice_toriel",
+      "File": "res://assets/audio/snd_text_voice_toriel.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_text_voice_typer",
+      "File": "res://assets/audio/snd_text_voice_typer.wav",
+      "Format": "wav",
+      "Volume": 1
+    },
+    {
+      "Name": "snd_vaporize",
+      "File": "res://assets/audio/snd_vaporize.wav",
+      "Format": "wav",
+      "Volume": 1
+    }
+  ],
+  "Objects": [
+    {
+      "Name": "battle_board",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_bullet",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_button_act",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "battle_button",
+      "Events": []
+    },
+    {
+      "Name": "battle_button_fight",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "battle_button",
+      "Events": []
+    },
+    {
+      "Name": "battle_button_item",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "battle_button",
+      "Events": []
+    },
+    {
+      "Name": "battle_button_mercy",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "battle_button",
+      "Events": []
+    },
+    {
+      "Name": "battle_button",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_damage",
+      "Sprite": "spr_battle_damage",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_death_particle_collision",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_death_particle",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_dialog_enemy",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_enemy",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_fader",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_menu_fight_anim_knife",
+      "Sprite": "spr_battle_menu_fight_anim_knife",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_menu_fight_hp_bar",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_menu_fight_knife",
+      "Sprite": "spr_battle_menu_fight_bg",
+      "Visible": true,
+      "Parent": "battle_menu_fight",
+      "Events": []
+    },
+    {
+      "Name": "battle_menu_fight",
+      "Sprite": "spr_battle_menu_fight_bg",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_menu_item_scrollbar",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_result_flee",
+      "Sprite": "spr_battle_menu_flee",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_soul_red",
+      "Sprite": "spr_battle_soul_red",
+      "Visible": true,
+      "Parent": "battle_soul",
+      "Events": []
+    },
+    {
+      "Name": "battle_soul",
+      "Sprite": "spr_battle_soul",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_turn",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle_ui",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "battle",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "block_corner",
+      "Sprite": "spr_block_corner",
+      "Visible": false,
+      "Parent": "block",
+      "Events": []
+    },
+    {
+      "Name": "block",
+      "Sprite": "spr_block",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "border",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "camera",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "char_box",
+      "Sprite": "spr_char_box",
+      "Visible": true,
+      "Parent": "char_sign",
+      "Events": []
+    },
+    {
+      "Name": "char_player",
+      "Sprite": "spr_char_frisk_down",
+      "Visible": true,
+      "Parent": "char",
+      "Events": []
+    },
+    {
+      "Name": "char_save",
+      "Sprite": "spr_char_save",
+      "Visible": true,
+      "Parent": "char_sign",
+      "Events": []
+    },
+    {
+      "Name": "char_sign",
+      "Sprite": "spr_char_sign",
+      "Visible": true,
+      "Parent": "char",
+      "Events": []
+    },
+    {
+      "Name": "char",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "block",
+      "Events": []
+    },
+    {
+      "Name": "closed_captions",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "demo_player",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "demo_recorder",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "encounter_anim",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "exclamation",
+      "Sprite": "spr_exclamation",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "face",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "fader",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "gameover_shard",
+      "Sprite": "spr_battle_soul_slice",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "gameover",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "hint_bgm",
+      "Sprite": "spr_hint_bgm",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "hint_border",
+      "Sprite": "spr_hint_border",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "hint_half_size",
+      "Sprite": "spr_hint_half_size",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "hint_landmark",
+      "Sprite": "spr_hint_landmark",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "logo",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "menu",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "shaker",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "text_single",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "text_typer",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "trigger_warp",
+      "Sprite": "spr_trigger",
+      "Visible": false,
+      "Parent": "trigger",
+      "Events": []
+    },
+    {
+      "Name": "trigger",
+      "Sprite": "spr_trigger",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "ui_box",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "ui_dialog",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "ui_menu",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "ui_save",
+      "Sprite": "",
+      "Visible": true,
+      "Parent": "",
+      "Events": []
+    },
+    {
+      "Name": "world",
+      "Sprite": "",
+      "Visible": false,
+      "Parent": "",
+      "Events": []
+    }
+  ],
+  "Rooms": [
+    {
+      "Name": "room_area_0",
+      "Width": 320,
+      "Height": 240,
+      "Objects": [
+        "block",
+        "char_box",
+        "char_player",
+        "char_save",
+        "char_sign",
+        "hint_border",
+        "hint_landmark",
+        "trigger_warp"
+      ],
+      "Instances": [
+        {
+          "Object": "block",
+          "X": 60,
+          "Y": 60,
+          "ScaleX": 9,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "block",
+          "X": 60,
+          "Y": 80,
+          "ScaleX": 1,
+          "ScaleY": 7,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "block",
+          "X": 220,
+          "Y": 80,
+          "ScaleX": 1,
+          "ScaleY": 4,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "block",
+          "X": 80,
+          "Y": 200,
+          "ScaleX": 8,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "char_player",
+          "X": 150,
+          "Y": 140,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "hint_landmark",
+          "X": 120,
+          "Y": 160,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "landmark_id",
+              "Kind": "number",
+              "Value": "0"
+            }
+          ]
+        },
+        {
+          "Object": "hint_border",
+          "X": 80,
+          "Y": 80,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "sprite",
+              "Kind": "ref",
+              "Value": "spr_border_simple"
+            }
+          ]
+        },
+        {
+          "Object": "trigger_warp",
+          "X": 220,
+          "Y": 160,
+          "ScaleX": 1,
+          "ScaleY": 2,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "target_room",
+              "Kind": "ref",
+              "Value": "room"
+            },
+            {
+              "Name": "target_landmark",
+              "Kind": "number",
+              "Value": "0"
+            }
+          ]
+        },
+        {
+          "Object": "char_save",
+          "X": 150,
+          "Y": 120,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "text",
+              "Kind": "string",
+              "Value": "* DETERMINATION."
+            }
+          ]
+        },
+        {
+          "Object": "char_box",
+          "X": 210,
+          "Y": 100,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "char_sign",
+          "X": 190,
+          "Y": 100,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "text",
+              "Kind": "string",
+              "Value": "* (This is a box.){pause}{clear}* (You can put an item\u0026  inside or take an item\u0026  out.){pause}{clear}* (The same box will appear\u0026  later,{sleep 10} so don\u0027t worry\u0026  about coming back.){pause}{clear}* (Sincerely,{sleep 10} a box lover.){pause}{end}"
+            }
+          ]
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Assets_1",
+          "Kind": "asset",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 0,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": [
+            {
+              "Sprite": "spr_default",
+              "X": 60,
+              "Y": 60,
+              "ScaleX": 9,
+              "ScaleY": 1,
+              "Rotation": 0,
+              "Colour": 4294967295
+            },
+            {
+              "Sprite": "spr_default",
+              "X": 60,
+              "Y": 80,
+              "ScaleX": 1,
+              "ScaleY": 7,
+              "Rotation": 0,
+              "Colour": 4294967295
+            },
+            {
+              "Sprite": "spr_default",
+              "X": 220,
+              "Y": 80,
+              "ScaleX": 1,
+              "ScaleY": 4,
+              "Rotation": 0,
+              "Colour": 4294967295
+            },
+            {
+              "Sprite": "spr_default",
+              "X": 80,
+              "Y": 200,
+              "ScaleX": 8,
+              "ScaleY": 1,
+              "Rotation": 0,
+              "Colour": 4294967295
+            }
+          ]
+        },
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 200,
+          "Visible": true,
+          "Colour": 4294967295,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_battle",
+      "Width": 640,
+      "Height": 480,
+      "Objects": [
+        "battle"
+      ],
+      "Instances": [
+        {
+          "Object": "battle",
+          "X": 0,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_gameover",
+      "Width": 640,
+      "Height": 480,
+      "Objects": [
+        "gameover"
+      ],
+      "Instances": [
+        {
+          "Object": "gameover",
+          "X": 320,
+          "Y": 352,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_init",
+      "Width": 640,
+      "Height": 480,
+      "Objects": [
+        "world"
+      ],
+      "Instances": [
+        {
+          "Object": "world",
+          "X": 0,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_logo",
+      "Width": 320,
+      "Height": 240,
+      "Objects": [
+        "hint_border",
+        "hint_half_size",
+        "logo"
+      ],
+      "Instances": [
+        {
+          "Object": "logo",
+          "X": 0,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "hint_border",
+          "X": 32,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": [
+            {
+              "Name": "sprite",
+              "Kind": "ref",
+              "Value": "spr_border_simple"
+            }
+          ]
+        },
+        {
+          "Object": "hint_half_size",
+          "X": 64,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_menu",
+      "Width": 320,
+      "Height": 240,
+      "Objects": [
+        "hint_half_size",
+        "menu"
+      ],
+      "Instances": [
+        {
+          "Object": "menu",
+          "X": 0,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        },
+        {
+          "Object": "hint_half_size",
+          "X": 32,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_settings",
+      "Width": 1024,
+      "Height": 768,
+      "Objects": [],
+      "Instances": [],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    },
+    {
+      "Name": "room_shop",
+      "Width": 320,
+      "Height": 240,
+      "Objects": [
+        "hint_half_size"
+      ],
+      "Instances": [
+        {
+          "Object": "hint_half_size",
+          "X": 32,
+          "Y": 0,
+          "ScaleX": 1,
+          "ScaleY": 1,
+          "Rotation": 0,
+          "Depth": 0,
+          "Variables": []
+        }
+      ],
+      "Layers": [
+        {
+          "Name": "Background",
+          "Kind": "background",
+          "Depth": 100,
+          "Visible": true,
+          "Colour": 4278190080,
+          "Sprite": "",
+          "Stretch": false,
+          "HSpeed": 0,
+          "VSpeed": 0,
+          "HTiled": false,
+          "VTiled": false,
+          "Graphics": []
+        }
+      ]
+    }
+  ]
+}
