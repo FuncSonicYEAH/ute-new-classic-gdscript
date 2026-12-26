@@ -119,7 +119,8 @@ func _text(file : Font, size : int, position : Vector2, text : String, color : C
 			x = position.x - width
 		_:
 			x = position.x
-	draw_string(file, Vector2(x, position.y + file.get_ascent(size)), text, HORIZONTAL_ALIGNMENT_LEFT, -1.0, size, color)
+	draw_string(file, Vector2(x, position.y + file.get_ascent(size)), text, HORIZONTAL_ALIGNMENT_LEFT, -1.0, size,
+		color, 3, 0, 0, FontMetrics.draw_oversampling(file))
 
 
 static func _frame(sprite_name : String) -> Texture2D:

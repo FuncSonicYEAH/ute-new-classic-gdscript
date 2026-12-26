@@ -45,6 +45,18 @@ static func advance(font : EngineFont, text : String) -> int:
 	return total
 
 
+## Returns the `draw_*` oversampling factor for [param font]: pixel fonts (imported with
+## antialiasing disabled) must stay rasterized at their base size so fractional canvas scaling
+## enlarges their texels with the nearest filter instead of re-rasterizing the glyphs at a
+## fractional size (which breaks their pixel grid). Antialiased fonts keep the viewport's
+## automatic oversampling.
+static func draw_oversampling(font : Font) -> float:
+	var file : FontFile = _unwrap(font)
+	if file != null and file.antialiasing == TextServer.FONT_ANTIALIASING_NONE:
+		return 1.0
+	return 0.0
+
+
 static func _unwrap(font : Font) -> FontFile:
 	var current : Font = font
 	while current is FontVariation:

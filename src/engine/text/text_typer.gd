@@ -1594,7 +1594,7 @@ func _draw_pass(font : Font, size : int, glyph_text : String, baseline : Vector2
 		return
 
 	draw_string(font, baseline + shift, glyph_text, HORIZONTAL_ALIGNMENT_LEFT, -1, size,
-		_tint(_average(corners), pass_alpha))
+		_tint(_average(corners), pass_alpha), 3, 0, 0, FontMetrics.draw_oversampling(font))
 
 
 ## Draws one glyph bitmap with a per-corner colour. draw_text_transformed_color reads the

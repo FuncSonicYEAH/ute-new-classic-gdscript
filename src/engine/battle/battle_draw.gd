@@ -19,4 +19,4 @@ static func text(canvas : CanvasItem, font : EngineFont, position : Vector2, tex
 	var file : Font = font.file if font != null and font.file != null else ThemeDB.fallback_font
 	var size : int = font.size if font != null else 16
 	canvas.draw_string(file, position, text_value, HORIZONTAL_ALIGNMENT_LEFT, -1.0, size,
-		Color(color.r, color.g, color.b, alpha))
+		Color(color.r, color.g, color.b, alpha), 3, 0, 0, FontMetrics.draw_oversampling(file))

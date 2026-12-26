@@ -198,7 +198,8 @@ func _draw_gradient_string(font : Font, baseline : Vector2, line_text : String, 
 			and top_left.is_equal_approx(bottom_left):
 		var uniform_color : Color = top_left
 		uniform_color.a = line_alpha
-		draw_string(font, baseline, line_text, HORIZONTAL_ALIGNMENT_LEFT, -1, size, uniform_color)
+		draw_string(font, baseline, line_text, HORIZONTAL_ALIGNMENT_LEFT, -1, size, uniform_color,
+			3, 0, 0, FontMetrics.draw_oversampling(font))
 		return
 
 	var width : float = font.get_string_size(line_text, HORIZONTAL_ALIGNMENT_LEFT, -1, size).x
@@ -240,7 +241,8 @@ func _draw_gradient_string(font : Font, baseline : Vector2, line_text : String, 
 			else:
 				var fallback_color : Color = left_top.lerp(right_top, 0.5).lerp(left_bottom.lerp(right_bottom, 0.5), 0.5)
 				fallback_color.a = line_alpha
-				draw_string(font, baseline + Vector2(pen, 0.0), glyph, HORIZONTAL_ALIGNMENT_LEFT, -1, size, fallback_color)
+				draw_string(font, baseline + Vector2(pen, 0.0), glyph, HORIZONTAL_ALIGNMENT_LEFT, -1, size, fallback_color,
+					3, 0, 0, FontMetrics.draw_oversampling(font))
 
 		pen += advance
 

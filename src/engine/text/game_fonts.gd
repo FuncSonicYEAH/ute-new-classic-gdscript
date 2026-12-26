@@ -150,7 +150,7 @@ static func draw(canvas : CanvasItem, font : Font, size : int, text : String, an
 			_:
 				x = anchor.x
 		canvas.draw_string(face, Vector2(x, first_baseline + sep * index), line,
-			HORIZONTAL_ALIGNMENT_LEFT, -1.0, size, tint)
+			HORIZONTAL_ALIGNMENT_LEFT, -1.0, size, tint, 3, 0, 0, FontMetrics.draw_oversampling(face))
 
 
 ## Screen size of a crypt block (used by tests).
